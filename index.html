@@ -271,13 +271,19 @@
     <article class="befana-model">
       <span class="befana-phone-icon" aria-hidden="true"></span>
       <div><h3>Samsung Galaxy A17</h3><p class="befana-meta">4G · 128 GB · Nuovo</p></div>
-      <p class="befana-price">149 €</p>
+      <div class="befana-price-row">
+        <p class="befana-price">149 €</p>
+        <a class="energy-class-link" href="https://eprel.ec.europa.eu/labels/smartphonestablets20231669/Label_2365700.pdf"><img src="images/efficienza-a.svg" width="70" height="32" alt="Etichetta Samsung Galaxy A17 4G: classe energetica A su scala A–G"></a>
+      </div>
       <a class="befana-check" href="https://wa.me/393381846260?text=Ciao%2C%20il%20Samsung%20Galaxy%20A17%204G%20128%20GB%20a%20149%20euro%20%C3%A8%20disponibile%3F" target="_blank" rel="noopener noreferrer" aria-label="Chiedi su WhatsApp la disponibilità del Samsung Galaxy A17">Chiedi su WhatsApp</a>
     </article>
     <article class="befana-model">
       <span class="befana-phone-icon" aria-hidden="true"></span>
       <div><h3>Samsung Galaxy A18</h3><p class="befana-meta">4G · 128 GB · Nuovo</p></div>
-      <p class="befana-price">199 €</p>
+      <div class="befana-price-row">
+        <p class="befana-price">199 €</p>
+        <a class="energy-class-link" href="https://eprel.ec.europa.eu/labels/smartphonestablets20231669/Label_2759851.pdf"><img src="images/efficienza-a.svg" width="70" height="32" alt="Etichetta Samsung Galaxy A18 4G: classe energetica A su scala A–G"></a>
+      </div>
       <a class="befana-check" href="https://wa.me/393381846260?text=Ciao%2C%20il%20Samsung%20Galaxy%20A18%204G%20128%20GB%20a%20199%20euro%20%C3%A8%20disponibile%3F" target="_blank" rel="noopener noreferrer" aria-label="Chiedi su WhatsApp la disponibilità del Samsung Galaxy A18">Chiedi su WhatsApp</a>
     </article>
   </div>
@@ -633,7 +639,7 @@ function extractLatestProduct(doc, sectionId){
   if(!section) return null;
   const cards=Array.from(section.querySelectorAll('.card'));
   for(const card of cards){
-    if(card.classList.contains('sold-out')) continue;
+    if(card.classList.contains('sold-out') || card.hasAttribute('data-latest-exclude')) continue;
     const titleEl=card.querySelector('.product-title');
     const priceEl=card.querySelector('.product-price');
     const descEl=card.querySelector('.product-desc');
