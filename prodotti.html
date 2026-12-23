@@ -185,6 +185,24 @@
     <section id="nuovi" class="section-block">
       <h2>Telefoni nuovi</h2>
       <div class="grid">
+        <div class="card" data-latest-exclude>
+          <img class="product-image" loading="lazy" decoding="async" src="https://shop.samsung.com/ie/images/products/30355/36936/2000x2000/SM-A175FZKBEUB.webp" alt="Samsung Galaxy A17 4G, immagine illustrativa">
+          <h3 class="product-title"><span class="product-brand">Samsung</span><span class="product-model">Galaxy A17 4G</span></h3>
+          <p class="product-price" data-price-label="Prezzo standard">Prezzo standard: €159.00</p>
+          <a class="energy-class-link" href="https://eprel.ec.europa.eu/labels/smartphonestablets20231669/Label_2365700.pdf"><img src="images/efficienza-a.svg" width="70" height="32" alt="Etichetta Samsung Galaxy A17 4G: classe energetica A su scala A–G"></a>
+          <button class="desc-toggle" type="button" aria-expanded="false">Dettagli +</button>
+          <p class="product-desc">Rete: 4G LTE<br>Memoria: 128 GB<br>RAM: 4 GB<br>Schermo: Super AMOLED 6,7&quot;<br>Fotocamera principale: 50 MP con OIS<br>Batteria: 5.000 mAh<br>Condizione: nuovo<br>Immagine illustrativa. Chiedi i colori disponibili.</p>
+          <a class="btn-card" href="https://wa.me/393381846260" target="_blank" rel="noopener noreferrer">Richiedi info</a>
+        </div>
+        <div class="card" data-latest-exclude>
+          <img class="product-image" loading="lazy" decoding="async" src="https://images.svijet-medija.hr/img/216749-154/Samsung%20Galaxy%20A18%20A185%20crni%20%281%29.jpg" alt="Samsung Galaxy A18 4G, immagine illustrativa">
+          <h3 class="product-title"><span class="product-brand">Samsung</span><span class="product-model">Galaxy A18 4G</span></h3>
+          <p class="product-price" data-price-label="Prezzo standard">Prezzo standard: €219.00</p>
+          <a class="energy-class-link" href="https://eprel.ec.europa.eu/labels/smartphonestablets20231669/Label_2759851.pdf"><img src="images/efficienza-a.svg" width="70" height="32" alt="Etichetta Samsung Galaxy A18 4G: classe energetica A su scala A–G"></a>
+          <button class="desc-toggle" type="button" aria-expanded="false">Dettagli +</button>
+          <p class="product-desc">Rete: 4G LTE<br>Memoria: 128 GB<br>RAM: 4 GB<br>Schermo: Super AMOLED 6,7&quot;<br>Fotocamera principale: 50 MP<br>Batteria: 5.000 mAh<br>Condizione: nuovo<br>Immagine illustrativa. Chiedi i colori disponibili.</p>
+          <a class="btn-card" href="https://wa.me/393381846260" target="_blank" rel="noopener noreferrer">Richiedi info</a>
+        </div>
         <div class="card">
           <img class="product-image" loading="lazy" decoding="async" src="https://www.powerplanetonline.com/cdnassets/honor_x6b_negro_01_l.jpg" alt="Honor X6b">
           <h3 class="product-title"><span class="product-brand">Honor</span><span class="product-model">X6b</span></h3>
@@ -562,7 +580,7 @@ document.querySelectorAll('.product-price').forEach((el)=>{
   if(!match) return;
   const value=parseFloat(match[1]);
   if(Number.isNaN(value)) return;
-  el.textContent='Prezzo: \u20AC' + value.toFixed(2);
+  el.textContent=(el.dataset.priceLabel || 'Prezzo') + ': \u20AC' + value.toFixed(2);
 });
 document.querySelectorAll('.desc-toggle').forEach((btn)=>{
   btn.addEventListener('click', ()=>{
