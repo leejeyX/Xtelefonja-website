@@ -1,7 +1,7 @@
 .befana-feature[hidden],.befana-entry[hidden]{display:none}
-.befana-feature{margin:4px 0 24px;padding:clamp(16px,4vw,30px);border:1px solid #c8dcd9;border-radius:20px;background:linear-gradient(140deg,#e1f3ed,#f8fbff 75%);color:#0f172a;scroll-margin-top:135px}
-.befana-kicker{display:flex;align-items:center;gap:8px;margin:0 0 10px;color:#115e59;font-size:.81rem;font-weight:800;letter-spacing:.045em;text-transform:uppercase}
-.befana-kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:#0f766e}
+.befana-feature{--befana-red:#b91c1c;margin:4px 0 24px;padding:clamp(16px,4vw,30px);border:1px solid #f3cbc7;border-top:4px solid var(--befana-red);border-radius:20px;background:linear-gradient(140deg,#fff1ef,#fdfbfc 52%,#f8fbff);color:#0f172a;scroll-margin-top:135px}
+.befana-kicker{display:inline-flex;align-items:center;gap:7px;margin:0 0 10px;padding:5px 10px;border-radius:999px;background:var(--befana-red);color:#fff;font-size:.81rem;font-weight:800;letter-spacing:.045em;text-transform:uppercase}
+.befana-kicker::before{content:"";flex:0 0 6px;width:6px;height:6px;border-radius:50%;background:currentColor}
 .befana-feature .befana-title{margin:0;border:0;padding:0;text-transform:none;font-size:clamp(1.45rem,4vw,2.1rem);line-height:1.15;letter-spacing:-.03em}
 .befana-description,.befana-note{color:#334155;line-height:1.5}
 .befana-description{margin:8px 0 18px}
@@ -11,7 +11,7 @@
 .befana-meta{margin:4px 0 0;color:#475569;font-size:.89rem}
 .befana-phone-icon{width:24px;height:37px;display:grid;place-items:end center;border:2px solid #0f766e;border-radius:6px;background:#e1f3ed}
 .befana-phone-icon::after{content:"";width:8px;height:2px;margin-bottom:3px;border-radius:3px;background:#0f766e}
-.befana-price{grid-column:2;margin:0;font-size:1.65rem;line-height:1.15;font-weight:850;font-variant-numeric:tabular-nums}
+.befana-price{grid-column:2;margin:0;color:var(--befana-red);font-size:1.65rem;line-height:1.15;font-weight:850;font-variant-numeric:tabular-nums}
 .befana-check{grid-column:2;justify-self:start;display:inline-flex;align-items:center;min-height:44px;padding:8px 11px;border-radius:9px;background:#0f766e;color:#fff;text-decoration:none;font-size:.9rem;font-weight:750}
 .befana-check:hover{background:#115e59}
 .befana-check:focus-visible,.befana-entry a:focus-visible{outline:2px solid #115e59;outline-offset:3px}
