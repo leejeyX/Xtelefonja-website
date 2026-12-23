@@ -24,3 +24,12 @@
 .energy-class-link{display:inline-flex;align-self:flex-start;max-width:100%;margin:4px 0}
 .energy-class-link img{display:block;width:70px;height:32px;max-width:100%}
 .energy-class-link:focus-visible{outline:2px solid #115e59;outline-offset:3px}
+
+/* Keep the reference price and the current shop price visibly distinct. */
+.befana-price-compare{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:12px;padding:12px 0 4px}
+.befana-current{min-width:0;border-left:1px solid #e8d5d4;padding-left:12px}
+.befana-price-label,.befana-reference-note{margin:0;color:#475569;font-size:.81rem;line-height:1.28}
+.befana-price-label{min-height:2.56em;font-weight:700}
+.befana-reference-amount{margin:4px 0 3px;color:#475569;font-size:1.125rem;line-height:1.25;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.befana-price-compare .befana-price{margin-top:4px;white-space:nowrap;font-size:clamp(1.38rem,3.8vw,1.65rem)}
+.befana-model .befana-price-row{gap:0}
