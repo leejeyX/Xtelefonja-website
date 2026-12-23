@@ -48,6 +48,8 @@
     "areaServed": "Roma"
   }
   </script>
+  <link rel="stylesheet" href="befana-2027.css">
+  <script src="befana-2027.js" defer></script>
   <script src="site.js" defer></script>
 
   <style>
@@ -261,6 +263,54 @@
 
 <div class="container">
 
+<section id="befana-2027" class="befana-feature" data-befana-2027 hidden aria-labelledby="befana-title">
+  <p class="befana-kicker">Offerta di Natale · Xtelefonja Roma</p>
+  <h2 id="befana-title" class="befana-title">Samsung Galaxy A17 e A18</h2>
+  <p class="befana-description">Smartphone nuovi in negozio. Offerta valida fino alla Befana (<time datetime="2027-01-06">6 gennaio 2027</time> incluso).</p>
+  <div class="befana-grid">
+    <article class="befana-model">
+      <span class="befana-phone-icon" aria-hidden="true"></span>
+      <div><h3>Samsung Galaxy A17</h3><p class="befana-meta">4G · 128 GB · Nuovo</p></div>
+      <div class="befana-price-compare">
+        <div class="befana-reference">
+          <p class="befana-price-label">Prezzo consigliato dal produttore</p>
+          <p class="befana-reference-amount"><s>209,90&nbsp;€</s></p>
+          <p class="befana-reference-note">Non è il prezzo precedente di Xtelefonja.</p>
+        </div>
+        <div class="befana-current">
+          <p class="befana-price-label">Prezzo Xtelefonja</p>
+          <p class="befana-price">149,00&nbsp;€</p>
+        </div>
+      </div>
+      <div class="befana-price-row">
+        <a class="energy-class-link" href="https://eprel.ec.europa.eu/labels/smartphonestablets20231669/Label_2365700.pdf"><img src="images/efficienza-a.svg" width="70" height="32" alt="Etichetta Samsung Galaxy A17 4G: classe energetica A su scala A–G"></a>
+      </div>
+      <a class="befana-check" href="https://wa.me/393381846260?text=Ciao%2C%20il%20Samsung%20Galaxy%20A17%204G%20128%20GB%20a%20149%20euro%20%C3%A8%20disponibile%3F" target="_blank" rel="noopener noreferrer" aria-label="Chiedi su WhatsApp la disponibilità del Samsung Galaxy A17">Chiedi su WhatsApp</a>
+    </article>
+    <article class="befana-model">
+      <span class="befana-phone-icon" aria-hidden="true"></span>
+      <div><h3>Samsung Galaxy A18</h3><p class="befana-meta">4G · 128 GB · Nuovo</p></div>
+      <div class="befana-price-compare">
+        <div class="befana-reference">
+          <p class="befana-price-label">Prezzo consigliato dal produttore</p>
+          <p class="befana-reference-amount"><s>289,90&nbsp;€</s></p>
+          <p class="befana-reference-note">Non è il prezzo precedente di Xtelefonja.</p>
+        </div>
+        <div class="befana-current">
+          <p class="befana-price-label">Prezzo Xtelefonja</p>
+          <p class="befana-price">199,00&nbsp;€</p>
+        </div>
+      </div>
+      <div class="befana-price-row">
+        <a class="energy-class-link" href="https://eprel.ec.europa.eu/labels/smartphonestablets20231669/Label_2759851.pdf"><img src="images/efficienza-a.svg" width="70" height="32" alt="Etichetta Samsung Galaxy A18 4G: classe energetica A su scala A–G"></a>
+      </div>
+      <a class="befana-check" href="https://wa.me/393381846260?text=Ciao%2C%20il%20Samsung%20Galaxy%20A18%204G%20128%20GB%20a%20199%20euro%20%C3%A8%20disponibile%3F" target="_blank" rel="noopener noreferrer" aria-label="Chiedi su WhatsApp la disponibilità del Samsung Galaxy A18">Chiedi su WhatsApp</a>
+    </article>
+  </div>
+  <p class="befana-note">Via Francesco Grimaldi 120, Roma · Fino a esaurimento scorte.</p>
+  <p class="befana-note">Prezzi consigliati riportati da Unieuro a titolo di confronto, non prezzi precedenti di Xtelefonja.</p>
+</section>
+
 <section id="products" style="margin-top:20px">
   <h2>I nostri prodotti</h2>
   <div class="grid products-grid">
@@ -280,15 +330,9 @@
     </div>
     <div class="card">
       <h3>Telefoni usati</h3>
-      <div class="latest-label">Ultimo arrivato</div>
+      <div class="latest-label">Disponibilità</div>
       <div class="latest-preview" data-latest-box="usato">
-        <div class="latest-card">
-          <img class="latest-image" src="https://ak-asset.jarir.com/akeneo-prod/asset/f/3/a/5/f3a52f3482c0f4b53bee5027c2cd211fddb971ab_650942.jpg" alt="Samsung Galaxy S25 Ultra" loading="lazy" decoding="async">
-          <h4 class="product-title"><span class="product-brand">Samsung</span><span class="product-model">Galaxy S25 Ultra</span></h4>
-          <p class="latest-price">Prezzo: €699.00</p>
-          <button type="button" class="desc-toggle" aria-expanded="false">Dettagli +</button>
-          <p class="latest-desc">Memoria: 256GB<br>RAM: 12GB<br>Schermo: 6.9&quot;<br>Camera: 200MP<br>Batteria: 5000mAh<br>Colore: Nero<br>Condizione: Usato Grado B</p>
-        </div>
+        <p class="muted">Chiedici quali modelli sono disponibili.</p>
       </div>
       <a class="btn-card" href="prodotti.html#usato">Altri</a>
     </div>
@@ -610,7 +654,7 @@ function extractLatestProduct(doc, sectionId){
   if(!section) return null;
   const cards=Array.from(section.querySelectorAll('.card'));
   for(const card of cards){
-    if(card.classList.contains('sold-out')) continue;
+    if(card.classList.contains('sold-out') || card.hasAttribute('data-latest-exclude')) continue;
     const titleEl=card.querySelector('.product-title');
     const priceEl=card.querySelector('.product-price');
     const descEl=card.querySelector('.product-desc');
